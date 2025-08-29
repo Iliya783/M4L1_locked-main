@@ -1,0 +1,2 @@
+API_TOKEN = '8207313999:AAFz_-tWLJ3Qgw7R4mrvth7jBLGWerGJ0pA'
+DATABASE = 'data.db'
